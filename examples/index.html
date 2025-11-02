@@ -40,15 +40,14 @@ This is a **Markdown** editor with a live *preview*.
 </textarea>
     </div>
 
+    <!-- Carrega o script de inicialização do editor -->
+    <script src="../src/js/pp-md-editor.js" type="module"></script>
     <script type="module">
         import PPMdEditor from '../src/js/pp-md-editor.js';
 
         const editor = new PPMdEditor({
             element: '#my-editor',
-            lang: 'pt-br',
-            autoPreview: true,
-            // A lista completa de botões é usada por padrão quando a opção 'buttons' não é fornecida.
-            // Deixando comentado para usar o padrão, que inclui todos os botões.
+            lang: 'pt-br'
         });
     </script>
 </body>

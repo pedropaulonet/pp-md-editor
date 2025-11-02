@@ -45,14 +45,46 @@ To integrate `pp-md-editor` into your project, include the `pp-md-editor.min.js`
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>pp-md-editor Demo</title>
-    <link rel="stylesheet" href="./dist/pp-md-editor.min.css">
+    <link rel="stylesheet" href="./src/css/pp-md-editor.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f4f5;
+            color: #333;
+            padding: 20px;
+            display: grid;
+            place-items: center;
+            min-height: 90vh;
+            margin: 0;
+        }
+        .container {
+            width: 100%;
+            max-width: 900px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+    </style>
 </head>
 <body>
-    <!-- The editor will replace this textarea -->
-    <textarea id="my-editor">Hello **world**!</textarea>
+    <div class="container">
+        <h1>pp-md-editor</h1>
+        <textarea id="my-editor">### Welcome to pp-md-editor!
 
+This is a **Markdown** editor with a live *preview*.
+
+- Use the toolbar to format your text.
+- Or use keyboard shortcuts like Ctrl+B for bold.
+
+[Learn more about Markdown](https://www.markdownguide.org/)
+</textarea>
+    </div>
+
+    <!-- Carrega o script de inicialização do editor -->
+    <script src="./src/js/pp-md-editor.js" type="module"></script>
     <script type="module">
-        import PPMdEditor from './dist/pp-md-editor.min.js';
+        import PPMdEditor from './src/js/pp-md-editor.js';
 
         const editor = new PPMdEditor({
             element: '#my-editor',

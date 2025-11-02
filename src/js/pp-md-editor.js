@@ -39,7 +39,7 @@ class PPMdEditor {
     #defaults = {
         element: '',
         lang: 'en',
-        langDir: './assets/lang',
+        langDir: '../src/lang',
         buttons: [
             'h1', 'h2', 'h3', '|', 'bold', 'italic', 'strikethrough', '|',
             'ol', 'ul', 'checklist', 'hr', '|',
