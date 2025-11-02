@@ -1,0 +1,24 @@
+{
+  "name": "pp-md-editor",
+  "version": "alpha-01",
+  "description": "A lightweight Markdown editor with live preview, built with vanilla JavaScript.",
+  "main": "dist/pp-md-editor.min.js",
+  "module": "src/js/pp-md-editor.js",
+  "scripts": {
+    "start": "live-server examples/",
+    "build": "echo \"Build script not yet implemented.\"",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "markdown",
+    "editor",
+    "javascript",
+    "frontend",
+    "wysiwyg"
+  ],
+  "author": "Pedro Paulo",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
